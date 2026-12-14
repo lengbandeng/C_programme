@@ -1,0 +1,12 @@
+# 编译产物
+*.exe
+*.o
+*.obj
+
+# 本地杂项与个人文件（不上传）
+Enter
+.vscode/settings.json
+vscode_backup/
+恢复配置.bat
+C语言水平评估与补强路线.md
+C语言补强任务清单.md
