@@ -4,8 +4,12 @@
 int main(){
 
     //1.malloc申请连续空间
-    int *p=malloc(5*sizeof(int));//申请连续的n个字节空间,但是返回值是void(没有),因此要强转
+    int *p=(int *)malloc(5*sizeof(int));//申请连续的n个字节空间,但是返回值是void(没有),因此要强转
     //不能用sizeof测量p得到申请的内存空间，这样得到的是"p"的内存
+    if(p==NULL)
+    {
+        return -1;
+    }
     printf("%p\n",p);
 
     //赋值
