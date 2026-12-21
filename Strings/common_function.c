@@ -14,7 +14,7 @@ int main()
     printf("长度是%d\n",len1);
     printf("长度是%d\n",len2);
 
-    //strlen不计算结束标记.一个中文2字节
+    //strlen不计算结束标记\0。补充:一个中文2字节
 
     //2.strcat
     strcat(str2,str1);
