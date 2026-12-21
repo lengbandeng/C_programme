@@ -7,7 +7,7 @@
             "command": "cmd",
             "args": [
                 "/c",
-                "E:/ege_ucrt/compile.bat",
+                "compile.bat",
                 "${file}"
             ],
             "options": {

@@ -1,0 +1,11 @@
+{
+    "editor.acceptSuggestionOnCommitCharacter": false,
+    "editor.quickSuggestionsDelay": 0,
+    "editor.quickSuggestions": {
+        "other": "offWhenInlineCompletions",
+        "comments": "off",
+        "strings": "off"
+    },
+    "C_Cpp.debugShortcut": false,
+    "Codegeex.RepoIndex": true
+}
